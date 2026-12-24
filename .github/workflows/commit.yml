@@ -16,7 +16,7 @@ jobs:
           token: ${{ secrets.GH_TOKEN }}
 
           # Options
-          user: worksinshadows
+          user: worksinshadow
           template: classic
           base: ""
           plugin_isocalendar: yes
