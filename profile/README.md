@@ -4,12 +4,14 @@
 </p-->
 <div align="center">
 
+![RyannKim327's GitHub ID](https://ghuserid.netlify.app/api/card?username=worksinshadow&theme=dark&accent=%23a78bfa&org=Master+Piece+of+Paper&role=A+certified+tambay)
+
 # Ryann Kim Sesgundo
 
 ### Master Piece of Paper
 
-![](https://gitlyy.vercel.app/api/profile?username=RyannKim327&hide_border=true)
-![](https://gitlyy.vercel.app/api/overview?username=RyannKim327&hide_border=true)
+![](https://gitlyy.vercel.app/api/profile?username=worksinshadow&hide_border=true)
+![](https://gitlyy.vercel.app/api/overview?username=worksinshadow&hide_border=true)
 
 </div>
 
@@ -46,7 +48,7 @@
 | 10. [NPM Packages](https://github.com/stars/RyannKim327/lists/npm-packages)              | 10. [Google Fonts](https://fonts.google.com/)                 | 10. [Android Development](https://drive.google.com/file/d/1lqMxlZTKNl_2TOw60MJ8F2ZHqI9El497/view?usp=drive_link)       |
 |                                                                                          | 11. [Sololearn](https://sololearn.com)                        |                                                                                                                        |
 
-> For more repositories, just go [here](https://github.com/stars/RyannKim327/lists/my-repos).
+> For more repositories, just go [here](https://github.com/stars/worksinshadow/lists/my-repos).
 
 ---
 
@@ -123,12 +125,12 @@
 
 ## Activities
 
-|                                                                                                              |                                                                                                                                            |
-| :----------------------------------------------------------------------------------------------------------- | -----------------------------------------------------------------------------------------------------------------------------------------: |
-| ![](https://readme-stats-github.pages.dev/api?username=ryannkim327&theme=dark&show_icons=true&theme=radical) |                                 ![](https://readme-stats-github.pages.dev/api/cards/repos-per-language?username=RyannKim327&theme=radical) |
-| ![](https://gitlyy.vercel.app/api/languages?username=RyannKim327&hide_border=true)                           |       ![](https://readme-stats-github.pages.dev/api/cards/most-commit-language?username=RyannKim327&theme=radical&hide=jupyter%20notebook) |
-| ![](https://trophy.ryglcloud.net/?username=RyannKim327&theme=radical&column=4)                               | ![Mr.RySes Wakatime](https://github-readme-stats.vercel.app/api/wakatime?username=ryannkim327&theme=radical&layout=compact&langs_count=10) |
-| ![](https://gitlyy.vercel.app/api/languages/repos?username=RyannKim327&hide_border=true)                     |                                                            ![](https://gitlyy.vercel.app/api/issues?username=RyannKim327&hide_border=true) |
+|                                                                                                                |                                                                                                                                              |
+| :------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------: |
+| ![](https://readme-stats-github.pages.dev/api?username=worksinshadow&theme=dark&show_icons=true&theme=radical) |                                 ![](https://readme-stats-github.pages.dev/api/cards/repos-per-language?username=worksinshadow&theme=radical) |
+| ![](https://gitlyy.vercel.app/api/languages?username=worksinshadow&hide_border=true)                           |       ![](https://readme-stats-github.pages.dev/api/cards/most-commit-language?username=worksinshadow&theme=radical&hide=jupyter%20notebook) |
+| ![](https://trophy.ryglcloud.net/?username=worksinshadow&theme=radical&column=4)                               | ![Mr.RySes Wakatime](https://github-readme-stats.vercel.app/api/wakatime?username=worksinshadow&theme=radical&layout=compact&langs_count=10) |
+| ![](https://gitlyy.vercel.app/api/languages/repos?username=worksinshadow&hide_border=true)                     |                                                            ![](https://gitlyy.vercel.app/api/issues?username=worksinshadow&hide_border=true) |
 
 ---
 
@@ -297,7 +299,7 @@ Last Updated on 24/12/2026 14:26:24 UTC
 <table>
   <tr>
     <td>
-      <a href="https://facebook.com/MPOP.2016">
+      <a href="https://facebook.com/itsmasterpieceofpaper">
         <img src="https://raw.githubusercontent.com/CLorant/readme-social-icons/refs/heads/main/medium/colored/facebook.svg">
       </a>
     </td>
@@ -319,12 +321,12 @@ Last Updated on 24/12/2026 14:26:24 UTC
   </tr>
 </table>
 
-- [![committers.top badge](https://user-badge.committers.top/philippines/RyannKim327.svg)](https://user-badge.committers.top/philippines/RyannKim327)
+- [![committers.top badge](https://user-badge.committers.top/philippines/worksinshadow.svg)](https://user-badge.committers.top/philippines/worksinshadow)
 - [![wakatime](https://wakatime.com/badge/user/61954829-dd88-47de-8b67-7d673663ea1c.svg)](https://wakatime.com/@61954829-dd88-47de-8b67-7d673663ea1c)
-- [![committers.top badge](https://user-badge.committers.top/philippines_private/RyannKim327.svg)](https://user-badge.committers.top/philippines_private/RyannKim327)
+- [![committers.top badge](https://user-badge.committers.top/philippines_private/worksinshadow.svg)](https://user-badge.committers.top/philippines_private/worksinshadow)
 
 <div align="center">
 
-![](https://gitlyy.vercel.app/api/contribution?username=RyannKim327&hide_border=true)
+![](https://gitlyy.vercel.app/api/contribution?username=worksinshadow&hide_border=true)
 
 </div>
