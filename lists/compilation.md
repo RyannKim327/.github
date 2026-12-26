@@ -1,0 +1,60 @@
+### Compilation
+
+> Compillation of programs from different programming languages.
+
+| Repository | Language |
+| ---------- | -------- |
+| [Python-Programming-Compilation](https://github.com/worksinshadow/Python-Programming-Compilation) | ![](https://img.shields.io/badge/-Python-black?color=3572A5&style=flat&logo=python) |
+| [My-CS-Program](https://github.com/worksinshadow/My-CS-Program) | ![](https://img.shields.io/badge/-C%23-black?color=178600&style=flat&logo=dotnet) |
+| [cpp-compilled-programs](https://github.com/worksinshadow/cpp-compilled-programs) | ![](https://img.shields.io/badge/-C%2B%2B-black?color=f34b7d&style=flat&logo=cplusplus) |
+| [Java-compilled-programs](https://github.com/worksinshadow/Java-compilled-programs) | ![](https://img.shields.io/badge/-Java-black?color=b07219&style=flat&logo=openjdk) |
+| [FacebookBot](https://github.com/worksinshadow/FacebookBot) | ![](https://img.shields.io/badge/-JavaScript-black?color=f1e05a&style=flat&logo=javascript) |
+| [MPOP-Encryptions](https://github.com/worksinshadow/MPOP-Encryptions) | ![](https://img.shields.io/badge/-JavaScript-black?color=f1e05a&style=flat&logo=javascript) |
+| [Gender-Identification](https://github.com/worksinshadow/Gender-Identification) | ![](https://img.shields.io/badge/-JavaScript-black?color=f1e05a&style=flat&logo=javascript) |
+| [Julia-Compillation-Projects](https://github.com/worksinshadow/Julia-Compillation-Projects) | ![](https://img.shields.io/badge/-Julia-black?color=a270ba&style=flat&logo=julia) |
+| [Telegram-Bot](https://github.com/worksinshadow/Telegram-Bot) | ![](https://img.shields.io/badge/-JavaScript-black?color=f1e05a&style=flat&logo=javascript) |
+| [Basic-CRUD-in-PHP-and-MySQL](https://github.com/worksinshadow/Basic-CRUD-in-PHP-and-MySQL) | ![](https://img.shields.io/badge/-PHP-black?color=4F5D95&style=flat&logo=php) |
+| [Jupyter-Notebook](https://github.com/worksinshadow/Jupyter-Notebook) | ![](https://img.shields.io/badge/-Jupyter_Notebook-black?color=DA5B0B&style=flat&logo=jupyter) |
+| [Math-Topic-Namin](https://github.com/worksinshadow/Math-Topic-Namin) | ![](https://img.shields.io/badge/-Python-black?color=3572A5&style=flat&logo=python) |
+| [Quiz-Console](https://github.com/worksinshadow/Quiz-Console) | ![](https://img.shields.io/badge/-Python-black?color=3572A5&style=flat&logo=python) |
+| [us-app](https://github.com/worksinshadow/us-app) | ![](https://img.shields.io/badge/-Go-black?color=00ADD8&style=flat&logo=go) |
+| [DjangoPractice](https://github.com/worksinshadow/DjangoPractice) | ![](https://img.shields.io/badge/-Python-black?color=3572A5&style=flat&logo=python) |
+| [Jopayter](https://github.com/worksinshadow/Jopayter) | ![](https://img.shields.io/badge/-Python-black?color=3572A5&style=flat&logo=python) |
+| [C-Sharp-Compillations](https://github.com/worksinshadow/C-Sharp-Compillations) | ![](https://img.shields.io/badge/-C%23-black?color=178600&style=flat&logo=dotnet) |
+| [Online-Web-Games](https://github.com/worksinshadow/Online-Web-Games) | ![](https://img.shields.io/badge/-JavaScript-black?color=f1e05a&style=flat&logo=javascript) |
+| [Java-GUI](https://github.com/worksinshadow/Java-GUI) | ![](https://img.shields.io/badge/-Java-black?color=b07219&style=flat&logo=openjdk) |
+| [Python-Syntax-Game](https://github.com/worksinshadow/Python-Syntax-Game) | ![](https://img.shields.io/badge/-Python-black?color=3572A5&style=flat&logo=python) |
+| [Android-Development-Server](https://github.com/worksinshadow/Android-Development-Server) | ![](https://img.shields.io/badge/-JavaScript-black?color=f1e05a&style=flat&logo=javascript) |
+| [SQL-Samples](https://github.com/RyannKim327/SQL-Samples) | ![](https://img.shields.io/badge/-Python-black?color=3572A5&style=flat&logo=python) |
+| [Periodic-Table](https://github.com/worksinshadow/Periodic-Table) | ![](https://img.shields.io/badge/-CSS-black?color=563d7c&style=flat&logo=css3) |
+| [DLL-IT-Paradigm](https://github.com/worksinshadow/DLL-IT-Paradigm) | ![](https://img.shields.io/badge/-CSS-black?color=563d7c&style=flat&logo=css3) |
+| [MPOP-Verifier-APP](https://github.com/worksinshadow/MPOP-Verifier-APP) | ![](https://img.shields.io/badge/-Java-black?color=b07219&style=flat&logo=openjdk) |
+| [FlaskProject](https://github.com/worksinshadow/FlaskProject) | ![](https://img.shields.io/badge/-Python-black?color=3572A5&style=flat&logo=python) |
+| [Web-Challenges-for-Newbie](https://github.com/worksinshadow/Web-Challenges-for-Newbie) | ![](https://img.shields.io/badge/-JavaScript-black?color=f1e05a&style=flat&logo=javascript) |
+| [Java-Android-App-Features](https://github.com/worksinshadow/Java-Android-App-Features) | ![](https://img.shields.io/badge/-Java-black?color=b07219&style=flat&logo=openjdk) |
+| [vite-x-electron](https://github.com/worksinshadow/vite-x-electron) | ![](https://img.shields.io/badge/-TypeScript-black?color=3178c6&style=flat&logo=typescript) |
+| [capital-k-techsolutions.github.io](https://github.com/Capital-K-TechSolutions/capital-k-techsolutions.github.io) | ![](https://img.shields.io/badge/-TypeScript-black?color=3178c6&style=flat&logo=typescript) |
+| [iTP-Cybersec](https://github.com/itparadigmdll/iTP-Cybersec) | ![](https://img.shields.io/badge/-HTML-black?color=e34c26&style=flat&logo=html5) |
+| [RyannKim327](https://github.com/worksinshadow/RyannKim327) |  |
+| [iTP-SpecialSessions](https://github.com/worksinshadow/iTP-SpecialSessions) | ![](https://img.shields.io/badge/-HTML-black?color=e34c26&style=flat&logo=html5) |
+| [cardgame](https://github.com/worksinshadow/cardgame) | ![](https://img.shields.io/badge/-JavaScript-black?color=f1e05a&style=flat&logo=javascript) |
+| [ormyx](https://github.com/worksinshadow/ormyx) | ![](https://img.shields.io/badge/-TypeScript-black?color=3178c6&style=flat&logo=typescript) |
+| [ai-tutor](https://github.com/worksinshadow/ai-tutor) | ![](https://img.shields.io/badge/-TypeScript-black?color=3178c6&style=flat&logo=typescript) |
+| [College-Archives](https://github.com/RyannKim327/College-Archives) | ![](https://img.shields.io/badge/-JavaScript-black?color=f1e05a&style=flat&logo=javascript) |
+| [ctf](https://github.com/worksinshadow/ctf) | ![](https://img.shields.io/badge/-TypeScript-black?color=3178c6&style=flat&logo=typescript) |
+| [Anesidora](https://github.com/worksinshadow/Anesidora) | ![](https://img.shields.io/badge/-Blade-black?color=f7523f&style=flat) |
+| [krysanne](https://github.com/worksinshadow/krysanne) | ![](https://img.shields.io/badge/-HTML-black?color=e34c26&style=flat&logo=html5) |
+| [rust-compilation](https://github.com/worksinshadow/rust-compilation) | ![](https://img.shields.io/badge/-Rust-black?color=dea584&style=flat&logo=rust) |
+| [BetterLucenaCity](https://github.com/Better-Lucena-City/BetterLucenaCity) | ![](https://img.shields.io/badge/-TypeScript-black?color=3178c6&style=flat&logo=typescript) |
+| [clio](https://github.com/worksinshadow/clio) | ![](https://img.shields.io/badge/-Go-black?color=00ADD8&style=flat&logo=go) |
+| [notepad-flutter](https://github.com/worksinshadow/notepad-flutter) | ![](https://img.shields.io/badge/-Dart-black?color=00B4AB&style=flat&logo=dart) |
+| [Vynl](https://github.com/worksinshadow/Vynl) | ![](https://img.shields.io/badge/-Dart-black?color=00B4AB&style=flat&logo=dart) |
+| [constellation](https://github.com/RyannKim327/constellation) | ![](https://img.shields.io/badge/-Go-black?color=00ADD8&style=flat&logo=go) |
+| [confluences](https://github.com/worksinshadow/confluences) | ![](https://img.shields.io/badge/-TypeScript-black?color=3178c6&style=flat&logo=typescript) |
+| [vysl](https://github.com/worksinshadow/vysl) | ![](https://img.shields.io/badge/-TypeScript-black?color=3178c6&style=flat&logo=typescript) |
+| [zenpai](https://github.com/worksinshadow/zenpai) | ![](https://img.shields.io/badge/-JavaScript-black?color=f1e05a&style=flat&logo=javascript) |
+| [Rust-test](https://github.com/worksinshadow/Rust-test) | ![](https://img.shields.io/badge/-Rust-black?color=dea584&style=flat&logo=rust) |
+| [nes-300](https://github.com/worksinshadow/nes-300) | ![](https://img.shields.io/badge/-Dart-black?color=00B4AB&style=flat&logo=dart) |
+| [parmeng](https://github.com/worksinshadow/parmeng) | ![](https://img.shields.io/badge/-Rust-black?color=dea584&style=flat&logo=rust) |
+| [wakawrapped](https://github.com/worksinshadow/wakawrapped) | ![](https://img.shields.io/badge/-TypeScript-black?color=3178c6&style=flat&logo=typescript) |
+| [github-userid](https://github.com/worksinshadow/github-userid) | ![](https://img.shields.io/badge/-TypeScript-black?color=3178c6&style=flat&logo=typescript) |

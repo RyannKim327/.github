@@ -48,7 +48,8 @@
 | 10. [NPM Packages](https://github.com/stars/RyannKim327/lists/npm-packages)              | 10. [Google Fonts](https://fonts.google.com/)                 | 10. [Android Development](https://drive.google.com/file/d/1lqMxlZTKNl_2TOw60MJ8F2ZHqI9El497/view?usp=drive_link)       |
 |                                                                                          | 11. [Sololearn](https://sololearn.com)                        |                                                                                                                        |
 
-> For more repositories, just go [here](https://github.com/stars/worksinshadow/lists/my-repos).
+> For more repositories, just go [here](https://github.com/stars/worksinshadow/lists/my-repos).  
+> Local index: [Star Lists](../lists/README.md)
 
 ---
 
