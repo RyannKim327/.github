@@ -251,7 +251,7 @@ Last Updated on 24/12/2026 14:26:24 UTC
 
 ### Commit Activity
 
-[![Mr.RySes's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=RyannKim327&bg_color=0a0119&color=18cda9&line=00f583&point=00ff11&area=true&hide_border=true)](https://github.com/RyannKim327/github-readme-activity-graph)
+[![Mr.RySes's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=worksinshadow&bg_color=0a0119&color=18cda9&line=00f583&point=00ff11&area=true&hide_border=true)](https://github.com/RyannKim327/github-readme-activity-graph)
 
 ### Wakatime Activity
 
@@ -259,7 +259,7 @@ Last Updated on 24/12/2026 14:26:24 UTC
 
 ### GitHub Streak
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=RyannKim327&theme=transparent&date_format=j%2Fn%5B%2FY%5D&card_width=750&card_height=190)](https://git.io/streak-stats)
+[![GitHub Streak](https://streak-stats.demolab.com?user=worksinshadow&theme=transparent&date_format=j%2Fn%5B%2FY%5D&card_width=750&card_height=190)](https://git.io/streak-stats)
 
 ### Contribution Calendar
 
